@@ -1,0 +1,17 @@
+# conda environment created by install.sh
+/env/
+
+# Python / editor clutter
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+
+# projects and data people create inside the clone
+*_project/
+sybr_demo/
+Fast_track_input.tar.gz
+.snakemake/
+.sybr/
+outputs/
+logs/

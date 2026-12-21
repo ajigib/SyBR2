@@ -15,6 +15,13 @@ pre-computed alignments) it:
 Everything runs with one command, `sybr run`, on a workstation or a SLURM
 cluster. No root access, Docker or Singularity is needed.
 
+![SyBR workflow](docs/sybr_workflow.png)
+
+*How the inputs (blue) flow through each stage to the outputs (green). Each
+coloured route is a stage you can switch on or off under `run_stages` in
+`run_sybr_config.yaml`. Dotted routes are optional: supply the alignments
+yourself, or let SyBR compute them. [SVG version](docs/sybr_workflow.svg).*
+
 ---
 
 ## Contents
@@ -379,6 +386,7 @@ sybr                    the sybr command
 pipeline/               Snakemake pipeline, scripts and bundled tools
 templates/              default project settings
 validation/             built-in validation data, scripts and reports
+docs/                   workflow diagram (redraw: python3 docs/make_workflow_diagram.py)
 environment.yml         software versions (exact builds: environment.lock.txt)
 sybr_slurm.sh           generic SLURM script
 ```
